@@ -58,6 +58,7 @@
     (azure-cli.withExtensions [
      azure-cli-extensions.datashare
     ])
+    opencode
     kubectl # manage k8s cluster
     kubelogin # login to k8s cluster
     # # It is sometimes useful to fine-tune packages, for example, by applying
